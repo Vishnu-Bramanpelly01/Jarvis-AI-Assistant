@@ -33,8 +33,7 @@ def speak(text):
 
 if __name__ == "__main__":
 
-    speak("Intializing Jarvis.... ")
-
+    speak("Initializing Jarvis.... ")
     while True:
         try:
             with sr.Microphone() as source:
