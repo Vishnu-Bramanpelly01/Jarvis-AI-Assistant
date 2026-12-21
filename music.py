@@ -1,0 +1,1 @@
+music={"om":"https://youtu.be/yfHDJWWm0LE?si=O9yKHxvD5libYBy-","deva":"https://youtu.be/mWiZ4HYcFBs?si=3AvSXVI0027DGp0q","perfect":"https://youtu.be/cNGjD0VG4R8?si=HpLkOMQ1R-pxcU0t"}
