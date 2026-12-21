@@ -5,7 +5,7 @@ import music
 
 recognizer = sr.Recognizer()
 def process(command):
-    if " youtube" in command.lower():
+    if "youtube" in command.lower():
         return webbrowser.open("https://www.youtube.com")
     elif "google" in command.lower():
             return webbrowser.open("https://www.google.com")
