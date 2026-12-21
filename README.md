@@ -7,6 +7,57 @@ It can perform basic tasks based on voice commands.
 > 🚧 This project is currently in its early development stage. I'm continuously working to improve it and add new features.
 
 ---
+Operating System Compatibility & Setup
+
+Currently, Jarvis is configured for Windows using PowerShell and the Windows "System.Speech" engine.
+
+However, contributors using macOS and Linux can also run the project by making a small change to the text-to-speech implementation.
+
+🍎 For macOS Users
+
+1. Install the required libraries:
+
+pip install SpeechRecognition pyttsx3 pyaudio
+
+2. Replace the existing Windows "speak()" function with:
+
+import pyttsx3
+
+engine = pyttsx3.init()
+
+def speak(text):
+    engine.say(text)
+    engine.runAndWait()
+
+3. Run the project:
+
+python jarvis.py
+
+🐧 For Linux Users (Ubuntu/Debian)
+
+1. Install the required system dependencies:
+
+sudo apt update
+sudo apt install espeak-ng portaudio19-dev python3-pyaudio
+
+2. Install the Python libraries:
+
+pip install SpeechRecognition pyttsx3
+
+3. Replace the existing Windows "speak()" function with:
+
+import pyttsx3
+
+engine = pyttsx3.init()
+
+def speak(text):
+    engine.say(text)
+    engine.runAndWait()
+
+4. Run the project:
+
+python jarvis.py
+
 
 ## 💻 How to Run on Your System
 
@@ -157,5 +208,18 @@ You can add more songs to the music library!
 Jarvis will automatically open the corresponding YouTube link in your browser. 🚀
 
 ---
+🤝 A Note to Contributors
+
+Jarvis is currently developed and tested on Windows. However, I would love to see it working on macOS and Linux as well!
+
+If you're using macOS or Linux, feel free to try running the project using the instructions above.
+
+If you encounter any issues, find bugs, or have ideas to improve cross-platform compatibility, your feedback and contributions are always welcome.
+
+I'm still learning and improving this project, so every suggestion and contribution helps me make Jarvis better.
+
+Let's build something awesome together! 🚀
+
+Thank you, and happy coding! 💻
 
 > 💻 Thank you, and happy coding!
